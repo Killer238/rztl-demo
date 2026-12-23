@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://killer238.github.io/rztl-demo/inform-medial-site/sitemap.xml
